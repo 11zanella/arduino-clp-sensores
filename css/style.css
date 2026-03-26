@@ -1,0 +1,83 @@
+body{
+    background-color: rgb(79, 2, 143);
+    color: black;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    background-color: aliceblue;
+    border-radius: 16px;
+    padding: 0px 12px;
+
+}
+
+.k img{
+    width: 360px;
+    height: 360px;
+    border-radius: 16px;
+}
+
+.luz video{
+    width: 360px;
+    height: 360px;
+    border-radius: 16px;
+}
+
+.ultrasom video{
+    width: 360px;
+    height: 360px;
+    border-radius: 16px;
+}
+
+.cor img{
+    width: 360px;
+    height: 360px;
+    border-radius: 16px;
+}
+
+.vibra img{
+    width: 360px;
+    height: 360px;
+    border-radius: 16px;
+}
+
+.ldl img{
+    width: 360px;
+    height: 360px;
+    border-radius: 16px;
+}
+
+.ntc img{
+    width: 360px;
+    height: 360px;
+    border-radius: 16px;
+}
+
+.rele img{
+    width: 360px;
+    height: 360px;
+    border-radius: 16px;
+}
+
+.tinkerultra img{
+    width: 360px;
+    height: 360px;
+    border-radius: 16px;
+}
+
+.cont img{
+    width: 360px;
+    height: 360px;
+    border-radius: 16px;
+}
+
+details{
+    color: beige;
+}
+
+h1{
+    color: black;
+}
